@@ -289,8 +289,8 @@ importers:
         specifier: ^2.6.0
         version: 2.6.2
       hono:
-        specifier: ^4.7.0
-        version: 4.12.23
+        specifier: ^5.0.3
+        version: 5.0.3
       satori:
         specifier: ^0.12.0
         version: 0.12.2
@@ -2409,9 +2409,9 @@ packages:
     resolution: {integrity: sha512-Ox1pJVrDCyGHMG9CFg1tmrRUMRPRsAWYc/PinY0XzJU4K7y7vjNoLKIQ7BR5UJMCxNN8EM1MNDmHWA/B3aZUuw==}
     engines: {node: '>=6'}
 
-  hono@4.12.23:
-    resolution: {integrity: sha512-eIaZ9qDgu7XV0pxOCrg7/WhnQ6Ivm22UcxhXx/A3dcbqbbYgBEkc6e/J/s7j2tS96zoB0S9VBdLwQNCWwUo4LA==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.3:
+    resolution: {integrity: sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==}
+    engines: {node: '>=22.12.0'}
 
   html-void-elements@3.0.0:
     resolution: {integrity: sha512-bEqo66MRXsUGxWHV5IP0PUiAWwoEjba4VCzg0LjFJBpchPaTfyfCKTG6bc5F8ucKec3q5y6qOdGyYTSBEvhCrg==}
@@ -4893,7 +4893,7 @@ snapshots:
 
   hex-rgb@4.3.0: {}
 
-  hono@4.12.23: {}
+  hono@5.0.3: {}
 
   html-void-elements@3.0.0: {}
 
