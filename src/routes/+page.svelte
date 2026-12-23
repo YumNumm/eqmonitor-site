@@ -1,6 +1,7 @@
 <script lang="ts">
   import Features from '#lib/components/Features.svelte';
   import Hero from '#lib/components/Hero.svelte';
+  import Notice from '#lib/components/Notice.svelte';
   import Seo from '#lib/components/Seo.svelte';
 </script>
 
@@ -11,3 +12,4 @@
 
 <Hero />
 <Features />
+<Notice />
