@@ -1,3 +1,7 @@
+<script lang="ts">
+  import bosaiNetworkLogo from '#lib/assets/bosainetwork-logo-dark.svg';
+</script>
+
 <footer
   class="flex w-full flex-col items-start gap-3 border-t border-base-300 bg-base-200 p-4 shadow md:p-6"
 >
@@ -7,6 +11,18 @@
       >Ryotaro Onoue(aka. もぐもぐ)</a
     >.
   </span>
+  <div class="flex items-center gap-3 py-2 text-sm text-base-content/60">
+    <span>powered by</span>
+    <a href="https://bosai.network">
+      <img
+        src={bosaiNetworkLogo}
+        alt="BosaiNetwork"
+        width="149"
+        height="28"
+        class="h-7 w-auto"
+      />
+    </a>
+  </div>
   <ul
     class="flex flex-wrap items-center text-sm font-medium text-base-content/60"
   >
