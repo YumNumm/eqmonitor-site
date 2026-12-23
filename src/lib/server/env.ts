@@ -6,7 +6,6 @@ export interface AppEnv {
   PROJECTS_KV: KVNamespace;
 
   // service bindings
-  BETA_WORKER: Fetcher;
   OG_WORKER: Fetcher;
 
   // public vars (wrangler.jsonc)
@@ -20,9 +19,6 @@ export interface AppEnv {
   GITHUB_APP_ID: string;
   GITHUB_APP_PRIVATE_KEY: string;
   GITHUB_APP_INSTALLATION_ID: string;
-
-  // Beta config
-  BETA_GROUP_ID: string;
 }
 
 // secret は wrangler.jsonc に無く、生成される Env 型に含まれないため AppEnv として扱う
