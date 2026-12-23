@@ -50,8 +50,8 @@
               alt="{feature.title}の画面"
               loading="lazy"
               width="720"
-              height="1708"
-              class="mx-auto aspect-[3/4] w-full max-w-72 rounded-box object-cover object-top sm:aspect-auto"
+              height="1220"
+              class="mx-auto w-full max-w-72 rounded-box"
             />
           </figure>
           <div class="card-body p-4 pl-1 sm:p-5">
