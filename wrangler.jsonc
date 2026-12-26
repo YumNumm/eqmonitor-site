@@ -54,7 +54,8 @@
     {
       "custom_domain": true,
       "pattern": "eqmonitor.app",
-      "previews_enabled": true,
+      // true にすると *.eqmonitor.app のワイルドカードが作られ、assets.eqmonitor.app (R2) の配信を奪う。
+      "previews_enabled": false,
     },
   ],
   "observability": {
